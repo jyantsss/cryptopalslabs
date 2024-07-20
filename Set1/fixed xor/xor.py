@@ -12,6 +12,8 @@ def main():
     res = fixed_xor(arg1, arg2)
     print(res.hex())
 
+    
+
 if __name__ == "__main__":
     main()
 

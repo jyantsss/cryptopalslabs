@@ -1,6 +1,6 @@
 
 
-english_freq = "ETAOIN SHRDLU"
+english_freq = "ETAOIN SHRDLU" #global definition of variable
 
 def sb_xor(ip_bytes: bytes, key: int ):
     return bytes([b ^ key for b in ip_bytes])
