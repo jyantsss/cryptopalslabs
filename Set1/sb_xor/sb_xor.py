@@ -4,6 +4,13 @@ english_freq = "ETAOIN SHRDLU" #global definition of variable
 
 def sb_xor(ip_bytes: bytes, key: int ):
     return bytes([b ^ key for b in ip_bytes])
+'''b ^ key: Each byte from ip_bytes is XORed with the key 5.
+
+ASCII value of A is 65 (hex \x41), B is 66 (hex \x42), and C is 67 (hex \x43).
+XOR each byte with 5:
+65 ^ 5 = 68 (which is D)
+66 ^ 5 = 67 (which is C)
+67 ^ 5 = 66 (which is B)'''
 
 def scoring(decrypted_text) -> int:
     score = 0
@@ -16,7 +23,7 @@ def scoring(decrypted_text) -> int:
 def final_key(encoded_bytes):
     best_score = 0
     best_text = b""
-    best_key = None
+    best_key = None #None is a special value in Python that represents the absence of a value or no value. 
 
     for key in range(256):
         decoded_text = sb_xor(encoded_bytes, key)

@@ -7,7 +7,7 @@ def repeating_xor(plaintext, key):
     return bytes(encoded)
 
 def main():
-    plaintext = b"Burning 'em, if you ain't quick and nimble\nI go crazy when I hear a cymbal"
+    plaintext = b"Burning 'em, if you ain't quick and nimble\nI go crazy when I hear a cymbal" #b"" converts string into bytes form
     key = b"ICE"
 
     encoded_mssg = repeating_xor(plaintext, key)

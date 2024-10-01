@@ -1,3 +1,5 @@
+
+
 def PKCS7(mssg, block_size):
     padding_len = block_size - (len(mssg)%block_size)
     padding = bytes([padding_len]*padding_len)
